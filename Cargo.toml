@@ -1,0 +1,23 @@
+[package]
+name = "zynt"
+version = "0.1.0"
+edition = "2021"
+authors = ["Zynt Contributors"]
+description = "The AI-Native Programming Language - a sandboxed scripting language for AI agents"
+license = "MIT"
+repository = "https://github.com/yourusername/zynt"
+homepage = "https://github.com/yourusername/zynt"
+documentation = "https://github.com/yourusername/zynt/blob/main/docs/LANGUAGE_GUIDE.md"
+readme = "README.md"
+keywords = ["programming-language", "scripting", "ai", "sandbox", "interpreter"]
+categories = ["development-tools", "command-line-utilities", "parser-implementations"]
+
+[dependencies]
+
+[[bin]]
+name = "zynt"
+path = "src/main.rs"
+
+[lib]
+name = "zynt"
+path = "src/lib.rs"

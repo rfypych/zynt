@@ -1,0 +1,35 @@
+{
+    "name": "zynt",
+    "displayName": "Zynt Language",
+    "description": "Syntax highlighting for the Zynt programming language",
+    "version": "0.1.0",
+    "publisher": "zynt-lang",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "categories": [
+        "Programming Languages"
+    ],
+    "icon": "icon.png",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yourusername/zynt"
+    },
+    "contributes": {
+        "languages": [
+            {
+                "id": "zynt",
+                "aliases": ["Zynt", "zynt"],
+                "extensions": [".zy", ".zynt"],
+                "configuration": "./language-configuration.json"
+            }
+        ],
+        "grammars": [
+            {
+                "language": "zynt",
+                "scopeName": "source.zynt",
+                "path": "./syntaxes/zynt.tmLanguage.json"
+            }
+        ]
+    }
+}

@@ -1,0 +1,88 @@
+// Sprint 2 Feature Test: Standard Library & Assignment Operators
+// Run with: zynt examples/sprint2_test.zy
+
+// ========== STRING OPERATIONS ==========
+let msg = "  Hello, World!  "
+print("Original:", msg)
+print("Trimmed:", trim(msg))
+print("Upper:", upper(trim(msg)))
+print("Lower:", lower(trim(msg)))
+print("Contains 'World':", contains(msg, "World"))
+print("Replace:", replace(msg, "World", "Zynt"))
+print("Slice [2:7]:", slice(msg, 2, 7))
+print("Split by ',':", split(trim(msg), ", "))
+print("Starts with '  H':", starts_with(msg, "  H"))
+print("Ends with '  ':", ends_with(msg, "  "))
+
+// ========== JSON OPERATIONS ==========
+let json_str = "{\"name\": \"Zynt\", \"version\": 2}"
+let data = json_parse(json_str)
+print("\nParsed JSON:", data)
+print("Stringified:", json_stringify(data))
+
+// ========== ARRAY OPERATIONS ==========
+let arr = [5, 3, 1, 4, 2]
+print("\nOriginal array:", arr)
+print("Sorted:", sort(arr))
+print("Reversed:", reverse(arr))
+print("First:", first(arr))
+print("Last:", last(arr))
+
+let arr2 = [6, 7, 8]
+print("Concat:", concat(arr, arr2))
+
+let nested = [[1, 2], [3, 4], [5]]
+print("Flattened:", flatten(nested))
+
+let dups = [1, 2, 2, 3, 3, 3, 4]
+print("Unique:", unique(dups))
+
+// ========== MATH OPERATIONS ==========
+print("\nMath operations:")
+print("abs(-5):", abs(-5))
+print("min(3, 7):", min(3, 7))
+print("max(3, 7):", max(3, 7))
+print("floor(3.7):", floor(3.7))
+print("ceil(3.2):", ceil(3.2))
+print("round(3.5):", round(3.5))
+print("pow(2, 8):", pow(2, 8))
+print("sqrt(16):", sqrt(16))
+
+// ========== UTILITY FUNCTIONS ==========
+let obj = { name: "test", value: 42 }
+print("\nObject utilities:")
+print("keys:", keys(obj))
+print("values:", values(obj))
+print("entries:", entries(obj))
+
+print("\nType checks:")
+print("is_null(null):", is_null(null))
+print("is_array([1,2]):", is_array([1, 2]))
+print("is_object({}):", is_object({}))
+print("is_string('hi'):", is_string("hi"))
+print("is_number(42):", is_number(42))
+
+// ========== COMPOUND ASSIGNMENT ==========
+print("\nCompound assignment:")
+let x = 10
+print("x =", x)
+x += 5
+print("x += 5 =>", x)
+x -= 3
+print("x -= 3 =>", x)
+x *= 2
+print("x *= 2 =>", x)
+x /= 4
+print("x /= 4 =>", x)
+x %= 2
+print("x %= 2 =>", x)
+
+// ========== PIPELINE WITH STDLIB ==========
+print("\nPipeline demo:")
+let words = "hello,world,zynt,rocks"
+let parts = split(words, ",")
+let joined = join(parts, " | ")
+let result = upper(joined)
+print(result)
+
+print("\n✅ Sprint 2 Tests Complete!")

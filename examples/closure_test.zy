@@ -1,0 +1,25 @@
+// Closure Test - demonstrates lambda and closure capture
+
+// Basic anonymous function
+let double = fn(x) { return x * 2 }
+print("double(5):", double(5))
+
+// Lambda with HOF
+let numbers = [1, 2, 3, 4, 5]
+let squared = map(numbers, fn(x) { return x * x })
+print("squared:", squared)
+
+// Filter with inline fn
+let evens = filter(numbers, fn(x) { return x % 2 == 0 })
+print("evens:", evens)
+
+// Reduce with inline fn
+let sum = reduce(numbers, fn(a, b) { return a + b }, 0)
+print("sum:", sum)
+
+// Closure capturing outer variable
+let multiplier = 10
+let multiply = fn(x) { return x * multiplier }
+print("multiply(5) with multiplier=10:", multiply(5))
+
+print("✅ Closure Tests Complete!")

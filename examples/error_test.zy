@@ -1,0 +1,5 @@
+// Error Test Script - demonstrates enhanced error messages
+
+let x = 10
+let y = undefined_variable + x
+print(y)

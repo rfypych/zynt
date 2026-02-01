@@ -1,0 +1,35 @@
+# Compiled output
+/target/
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Package artifacts
+*.crate
+*.vsix
+
+# Test artifacts
+*.profraw
+*.profdata
+
+# Backup files
+*~
+*.bak
+*.orig

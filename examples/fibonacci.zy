@@ -1,0 +1,21 @@
+// Zynt Example: Fibonacci sequence
+// This demonstrates functions, loops, arrays, and the pipe operator.
+
+fn fib(n) {
+    if n <= 1 {
+        return n
+    }
+    return fib(n - 1) + fib(n - 2)
+}
+
+// Calculate first 10 Fibonacci numbers
+fn main() {
+    let result = []
+    for i in range(10) {
+        push(result, fib(i))
+    }
+    return result
+}
+
+// Run and display
+main()
